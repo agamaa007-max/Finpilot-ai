@@ -164,3 +164,4 @@ npm run build
 - **AI Safety:** OpenAI structured JSON extraction never invents missing fields (returns `null`). FinPilot Assistant uses predefined, tenant-scoped SQLAlchemy queries only—never model-generated SQL—and cannot approve payments or transfer funds.
 - **GST Disclaimers:** GSTIN validation checks 15-character format and mod-36 checksums only. It does not claim live GSTN portal verification or automatic GST return filing.
 - **Demo Mode Isolation:** Demo workspace records (`is_demo = true`) are isolated from registered customer businesses.
+
